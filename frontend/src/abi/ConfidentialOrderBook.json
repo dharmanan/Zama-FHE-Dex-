@@ -1,0 +1,47 @@
+{
+  "address": "0xF8E053692CEc3381B6b4D1CC356729Aff9c66A00",
+  "abi": [
+    {
+      "anonymous": false,
+      "inputs": [
+        { "indexed": true, "internalType": "address", "name": "user", "type": "address" },
+        { "indexed": false, "internalType": "bytes32", "name": "side", "type": "bytes32" },
+        { "indexed": false, "internalType": "euint32", "name": "priceHandle", "type": "bytes32" },
+        { "indexed": false, "internalType": "bytes", "name": "priceProof", "type": "bytes" },
+        { "indexed": false, "internalType": "euint32", "name": "qtyHandle", "type": "bytes32" },
+        { "indexed": false, "internalType": "bytes", "name": "qtyProof", "type": "bytes" }
+      ],
+      "name": "OrderPlaced",
+      "type": "event"
+    },
+    {
+      "inputs": [
+        { "internalType": "uint256", "name": "", "type": "uint256" }
+      ],
+      "name": "orders",
+      "outputs": [
+        { "internalType": "address", "name": "user", "type": "address" },
+        { "internalType": "bytes32", "name": "side", "type": "bytes32" },
+        { "internalType": "euint32", "name": "priceHandle", "type": "bytes32" },
+        { "internalType": "bytes", "name": "priceProof", "type": "bytes" },
+        { "internalType": "euint32", "name": "qtyHandle", "type": "bytes32" },
+        { "internalType": "bytes", "name": "qtyProof", "type": "bytes" }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        { "internalType": "bytes32", "name": "side", "type": "bytes32" },
+        { "internalType": "euint32", "name": "priceHandle", "type": "bytes32" },
+        { "internalType": "bytes", "name": "priceProof", "type": "bytes" },
+        { "internalType": "euint32", "name": "qtyHandle", "type": "bytes32" },
+        { "internalType": "bytes", "name": "qtyProof", "type": "bytes" }
+      ],
+      "name": "placeOrder",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ]
+}
