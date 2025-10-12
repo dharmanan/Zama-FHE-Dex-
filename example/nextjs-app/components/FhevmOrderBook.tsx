@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useFhevmEncryption, useFhevmDecryption } from "../../../packages/fhevm-sdk/src/adapters/react";
+import { useFhevmEncryption, useFhevmDecryption } from "./adapters/react";
 import type { EncryptedRequest, DecryptionRequest } from "../../../packages/fhevm-sdk/src/types";
 
 const RELAYER_URL = process.env.NEXT_PUBLIC_RELAYER_URL || "https://relayer.testnet.zama.cloud";
@@ -53,8 +53,8 @@ export default function FhevmOrderBook() {
       <button onClick={handleEncrypt}>Encrypt Order</button>
       <button onClick={handleDecrypt} disabled={!encrypted}>Decrypt Order</button>
       <div>
-        <pre>Encrypted: {JSON.stringify(encrypted, null, 2)}</pre>
-        <pre>Decrypted: {JSON.stringify(decrypted, null, 2)}</pre>
+        <pre>Encrypted: {encrypted ? JSON.stringify(encrypted, null, 2) : "Henüz şifrelenmedi"}</pre>
+        <pre>Decrypted: {decrypted ? JSON.stringify(decrypted, null, 2) : "Henüz çözülmedi"}</pre>
       </div>
     </div>
   );

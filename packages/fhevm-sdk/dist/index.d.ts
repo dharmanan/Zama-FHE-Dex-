@@ -1,2 +1,2 @@
-export * from "./encryption";
-export * from "./decryption";
+export * from "./encryption.js";
+export * from "./decryption.js";

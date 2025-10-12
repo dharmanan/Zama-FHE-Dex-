@@ -1,6 +1,6 @@
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import { useState } from "react";
-import { useFhevmEncryption, useFhevmDecryption } from "../../../packages/fhevm-sdk/src/adapters/react";
+import { useFhevmEncryption, useFhevmDecryption } from "./adapters/react";
 const RELAYER_URL = process.env.NEXT_PUBLIC_RELAYER_URL || "https://relayer.testnet.zama.cloud";
 const GATEWAY_URL = process.env.NEXT_PUBLIC_GATEWAY_URL || "https://gateway.sepolia.zama.ai/";
 export default function FhevmOrderBook() {
