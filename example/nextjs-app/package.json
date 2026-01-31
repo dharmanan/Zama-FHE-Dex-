@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@zama/fhevm-sdk": "file:../../packages/fhevm-sdk/zama-fhevm-sdk-0.1.0.tgz",
-    "next": "^14.2.32",
+    "next": "^16.1.5",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
